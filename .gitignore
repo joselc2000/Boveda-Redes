@@ -1,0 +1,13 @@
+# Ignorar el estado local del área de trabajo, ventanas abiertas y caché de Obsidian (esto cambia a cada click y satura Git)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# Opcionalmente ignorar caché de plugins
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/cache
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
